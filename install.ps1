@@ -1,4 +1,4 @@
-# DPH 安装脚本：在桌面创建 DPH 快捷方式（图标来自 assets\dph-app.ico）
+﻿# DPH 安装脚本：在桌面创建 DPH 快捷方式（图标来自 assets\dph-app.ico）
 $root = $PSScriptRoot
 $desktop = [Environment]::GetFolderPath('Desktop')
 $ws = New-Object -ComObject WScript.Shell
