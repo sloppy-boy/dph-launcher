@@ -33,7 +33,9 @@
 
 ## 自定义图标
 
-替换 `assets\dph.jpg` 为你自己的图片（正方形为佳），然后重新运行 `install.ps1` 重建桌面快捷方式。
+1. 准备一张正方形图片（推荐 512×512 以上）
+2. 生成多尺寸 `.ico`（可用 [icoconverter.com](https://icoconverter.com) 等在线工具，或任意图标生成器）
+3. 覆盖 `assets\dph-app.ico`，重新运行 `install.ps1` 重建桌面快捷方式
 
 ## 文件说明
 
@@ -43,10 +45,16 @@ dph-launcher/
 ├── open-browser-when-ready.ps1 # 看门狗：首页就绪后打开浏览器
 ├── install.ps1                # 一键创建桌面快捷方式
 ├── assets/
-│   ├── dph.jpg                # 图标源图（可替换）
-│   └── dph-app.ico            # 多尺寸图标（由 jpg 生成）
+│   └── dph-app.ico            # 多尺寸桌面图标（鲸鱼娘）
 └── README.md
 ```
+
+## 图标来源与许可
+
+- 默认图标为 **鲸鱼娘**（DeepSeek Harness 主题），来自 [fornarwhal/deepseek-whale-girl-icon](https://github.com/fornarwhal/deepseek-whale-girl-icon)
+- 角色形象：上善无形（原创 OC「溟月」）；DeepSeek 元素二创：ZipZipPipe；改进修复：QYQCAMIAO
+- 图标素材以 **CC BY-NC-SA 4.0** 授权（须署名、非商用、相同方式共享）
+- 本仓库脚本（.ps1 / README）以 MIT 授权；两者相互独立
 
 ## 常见问题
 
